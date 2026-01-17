@@ -1,0 +1,31 @@
+Timestamp                       Thread     Type        Activity             PID    TTL  
+2026-01-17 14:03:43.253696-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (Network) [com.apple.network:connection] nw_socket_handle_socket_event [C2.1.1.2:3] Socket received READ_CLOSE event
+2026-01-17 14:03:43.253827-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 2: read-side closed
+2026-01-17 14:03:43.253882-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 2: read-side closed
+2026-01-17 14:03:43.253923-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 2: read-side closed
+2026-01-17 14:03:43.254221-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 2: cleaning up
+2026-01-17 14:03:43.254376-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (Network) [com.apple.network:connection] [C2 169FCC75-0A45-4597-80D0-24F6E6868996 Hostname#3192794d:443 quic-connection, url: https://en.wikipedia.org/api/rest_v1/feed/configuration, definite, attribution: developer] cancel
+2026-01-17 14:03:43.254620-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (Network) [com.apple.network:connection] [C2 169FCC75-0A45-4597-80D0-24F6E6868996 Hostname#3192794d:443 quic-connection, url: https://en.wikipedia.org/api/rest_v1/feed/configuration, definite, attribution: developer] cancelled
+	[C2.1.1.2 7726D604-ABD9-4304-BD4E-9C1B01B40031 192.168.0.193:64581<->IPv4#66149f39:443]
+	Connected Path: satisfied (Path is satisfied), interface: en1[802.11], uses wifi, LQM: unknown
+	Privacy Stance: Not Eligible
+	Duration: 120.068s, DNS @0.000s took 0.010s, TCP @0.012s took 0.013s, TLS 1.3 took 0.029s
+	bytes in/out: 6414/1928, packets in/out: 5/6, rtt: 0.017s, retransmitted bytes: 0, out-of-order bytes: 0
+	ecn packets sent/acked/marked/lost: 0/0/0/0
+2026-01-17 14:03:43.255530-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (Network) [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C2] reporting state cancelled
+2026-01-17 14:03:43.255583-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 2: done
+2026-01-17 14:03:43.258533-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (Network) [com.apple.network:connection] nw_socket_handle_socket_event [C1.1.1.2:3] Socket received READ_CLOSE event
+2026-01-17 14:03:43.258586-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 1: read-side closed
+2026-01-17 14:03:43.258612-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 1: read-side closed
+2026-01-17 14:03:43.258641-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 1: read-side closed
+2026-01-17 14:03:43.258774-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 1: cleaning up
+2026-01-17 14:03:43.258836-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (Network) [com.apple.network:connection] [C1 A2A49438-E68B-4C84-87C8-703F19FFA2B7 Hostname#fb52e831:443 quic-connection, url: https://meta.wikimedia.org/w/api.php, definite, attribution: developer] cancel
+2026-01-17 14:03:43.258927-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (Network) [com.apple.network:connection] [C1 A2A49438-E68B-4C84-87C8-703F19FFA2B7 Hostname#fb52e831:443 quic-connection, url: https://meta.wikimedia.org/w/api.php, definite, attribution: developer] cancelled
+	[C1.1.1.2 AFA6FA14-209D-4770-B850-4CDF2B3FEBE0 192.168.0.193:64580<->IPv4#66149f39:443]
+	Connected Path: satisfied (Path is satisfied), interface: en1[802.11], uses wifi, LQM: unknown
+	Privacy Stance: Not Eligible
+	Duration: 120.076s, DNS @0.002s took 0.012s, TCP @0.015s took 0.013s, TLS 1.3 took 0.031s
+	bytes in/out: 13968/2110, packets in/out: 6/6, rtt: 0.017s, retransmitted bytes: 0, out-of-order bytes: 0
+	ecn packets sent/acked/marked/lost: 0/0/0/0
+2026-01-17 14:03:43.259614-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (Network) [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C1] reporting state cancelled
+2026-01-17 14:03:43.259758-0500 0x93ded5   Default     0x0                  522    0    Wikipedia: (CFNetwork) [com.apple.CFNetwork:Default] Connection 1: done
